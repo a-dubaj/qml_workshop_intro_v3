@@ -1,4 +1,5 @@
 ## An introduction to QML with PennyLane and PyTorch (April 2026)
+**<font color="red">This repository has been superseded by [QML PL+Torch Workshop V4 (October 2026)](https://github.com/ironfrown/qml_workshop_intro_v4)</font>**
 - **Author:** [Jacob Cybulski](https://jacobcybulski.com/) ([LinkedIn](https://www.linkedin.com/in/jacobcybulski/)), *Enquanted*
 - **Collaboration with:**
       Tomasz Rybotycki ([LinkedIn](https://www.linkedin.com/in/tomasz-rybotycki-01192582/)),
